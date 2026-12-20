@@ -1,0 +1,82 @@
+{
+  "stage": "Tuning",
+  "name": "Random Forest",
+  "cv": 0.6525703152617737,
+  "sd": 0.011808253294167119,
+  "without": 0.4932986139805514,
+  "params": {
+    "Logistic Regression": {
+      "clf__C": 1
+    },
+    "Random Forest": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 12
+    },
+    "Soft Voting": {
+      "clf__dt__max_depth": 8,
+      "clf__weights": [
+        4,
+        1,
+        1
+      ]
+    }
+  },
+  "n_train": 15326,
+  "n_test": 3832,
+  "options": {
+    "customer_segment": [
+      "consumer",
+      "enterprise",
+      "premium",
+      "small business"
+    ],
+    "order_priority": [
+      "high",
+      "low",
+      "normal",
+      "urgent"
+    ],
+    "product_category": [
+      "automotive",
+      "beauty",
+      "books",
+      "electronics",
+      "fashion",
+      "grocery",
+      "health & personal care",
+      "home & kitchen",
+      "office supplies",
+      "pet supplies",
+      "sports & fitness",
+      "toys"
+    ],
+    "package_size": [
+      "large",
+      "medium",
+      "oversized",
+      "small"
+    ],
+    "order_value_band": [
+      "10-49",
+      "100-499",
+      "1000+",
+      "50-99",
+      "500-999"
+    ],
+    "payment_method": [
+      "bank transfer",
+      "cash on delivery",
+      "credit card",
+      "debit card",
+      "digital wallet",
+      "paypal"
+    ],
+    "shipping_method": [
+      "economy",
+      "express",
+      "international",
+      "same day",
+      "standard"
+    ]
+  }
+}
